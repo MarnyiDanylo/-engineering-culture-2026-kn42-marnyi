@@ -62,5 +62,3 @@ def test_delete_item_and_repeat_returns_404():
 
     repeated = client.delete(f"/items/{item_id}")
     assert repeated.status_code == 404
-
-
