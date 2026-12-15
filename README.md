@@ -1,6 +1,6 @@
 # Афіша подій
 
-[![CI](https://github.com/MarnyiDanylo/-engineering-culture-2026-kn42-marnyi/actions/workflows/ci.yml/badge.svg)](https://github.com/MarnyiDanylo/-engineering-culture-2026-kn42-marnyi/actions/workflows/ci.yml)
+[![CI](https://github.com/MarnyiDanylo/engineering-culture-2026-kn42-marnyi/actions/workflows/ci.yml/badge.svg)](https://github.com/MarnyiDanylo/engineering-culture-2026-kn42-marnyi/actions/workflows/ci.yml)
 
 Вебсервіс «Афіша подій» на FastAPI для публікації, перегляду та відстеження статусів локальних подій: лекцій, воркшопів, студентських зустрічей і відкритих заходів. Проєкт призначений для організаторів заходів та відвідувачів, яким потрібен простий HTTP API зі списком подій, їхнім описом і поточним станом (`new` — анонсовано, `in_progress` — триває або відкрита реєстрація, `done` — завершено). На поточному етапі події зберігаються в пам'яті процесу та доступні через REST-ендпойнти й інтерактивну документацію Swagger UI (`/docs`).
 
@@ -12,7 +12,7 @@
 ## Запуск з релізу
 
 ```bash
-docker run --rm -p 8000:8000 ghcr.io/marnyidanylo/-engineering-culture-2026-kn42-marnyi:v0.1.0
+docker run --rm -p 8000:8000 ghcr.io/marnyidanylo/engineering-culture-2026-kn42-marnyi:v0.1.0
 ```
 
 ## Запуск сервісу
@@ -20,8 +20,8 @@ docker run --rm -p 8000:8000 ghcr.io/marnyidanylo/-engineering-culture-2026-kn42
 Клонуйте репозиторій у порожню папку та запустіть сервіс однією командою:
 
 ```bash
-git clone https://github.com/MarnyiDanylo/-engineering-culture-2026-kn42-marnyi.git
-cd -engineering-culture-2026-kn42-marnyi
+git clone https://github.com/MarnyiDanylo/engineering-culture-2026-kn42-marnyi.git
+cd engineering-culture-2026-kn42-marnyi
 make run
 ```
 
