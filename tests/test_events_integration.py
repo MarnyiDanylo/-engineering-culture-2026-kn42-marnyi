@@ -33,3 +33,16 @@ def test_filter_and_sort_events_together():
     assert response.status_code == 200
     titles = [item["title"] for item in response.json()]
     assert titles == ["Друга подія", "Перша подія"]
+
+
+def test_too_long_description_returns_422():
+    storage.clear()
+    too_long = "a" * 2001
+
+    created = client.post("/items", json={"title": "Подія", "description": too_long})
+    assert created.status_code == 422
+
+    valid = client.post("/items", json={"title": "Подія", "description": "Короткий опис"})
+    item_id = valid.json()["id"]
+    updated = client.patch(f"/items/{item_id}", json={"description": too_long})
+    assert updated.status_code == 422
